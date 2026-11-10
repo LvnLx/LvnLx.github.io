@@ -8,18 +8,18 @@ export const workExperiences: WorkExperience[] = [
   {
     id: "backend-engineer-ii",
     title: {
-      english: "Backend Engineer II",
-      german: "Backend Engineer II",
+      english: "Software Engineer II",
+      german: "Software Engineer II",
     },
     employerId: "spotify",
     specializationIds: ["backend", "data"],
     isActive: true,
   },
   {
-    id: "software-engineer-audio",
+    id: "lead-software-engineer",
     title: {
-      english: "Software Engineer - Audio",
-      german: "Software Engineer - Audio",
+      english: "Lead Software Engineer",
+      german: "Lead Software Engineer",
     },
     employerId: "kick-snare-hat-apps",
     specializationIds: ["systems", "backend"],
